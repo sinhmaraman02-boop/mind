@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assesment</title>
+    <link rel="stylesheet" href="nav.css">
+    <link rel="stylesheet" href="ass.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- <link rel="stylesheet" href="style.css"> -->
+</head>
+<body>
+        <nav class="navbar">
+      <div class="logo">
+        <img src="/img/WhatsApp Image 2026-03-13 at 12.27.48 PM (1).jpeg " alt="logo">
+        <span>MindCare</span>
+    </div>
+ <link rel="stylesheet" href="style.css">
+    <ul class="nav-links">
+        <li><a href="home.html" class="active">Home</a></li>
+        <li><a href="meditation.html">Meditation</a></li>
+        <li><a href="mood.html">Mood Tracker</a></li>
+        <li><a href="journal.html">Journal</a></li>
+        <li><a href="assesment.html">Assessment</a></li>
+    </ul>
+
+    <div class="nav-buttons">
+        <a href="help.html" class="btn-outline">Help</a>
+        <a href="meditation.html" class="btn-primary">Start Meditation</a>
+    </div>
+    </nav>
+   <!--form -->
+   <section class="assessment">
+
+<h1>Mental Health Self‑Assessment</h1>
+<p>Answer honestly based on the past 2 weeks.</p>
+<form id="assessmentForm">
+
+<div class="question">
+<p>1. I feel stressed or overwhelmed.</p>
+<label><input type="radio" name="q1" value="1"> Rarely</label>
+<label><input type="radio" name="q1" value="2"> Sometimes</label>
+<label><input type="radio" name="q1" value="3"> Often</label>
+<label><input type="radio" name="q1" value="4"> Almost Always</label>
+</div>
+
+<div class="question">
+<p>2. I have trouble sleeping.</p>
+<label><input type="radio" name="q2" value="1"> Rarely</label>
+<label><input type="radio" name="q2" value="2"> Sometimes</label>
+<label><input type="radio" name="q2" value="3"> Often</label>
+<label><input type="radio" name="q2" value="4"> Almost Always</label>
+</div>
+
+<div class="question">
+<p>3. I feel anxious or nervous.</p>
+<label><input type="radio" name="q3" value="1"> Rarely</label>
+<label><input type="radio" name="q3" value="2"> Sometimes</label>
+<label><input type="radio" name="q3" value="3"> Often</label>
+<label><input type="radio" name="q3" value="4"> Almost Always</label>
+</div>
+
+<div class="question">
+<p>4. I find it difficult to concentrate.</p>
+<label><input type="radio" name="q4" value="1"> Rarely</label>
+<label><input type="radio" name="q4" value="2"> Sometimes</label>
+<label><input type="radio" name="q4" value="3"> Often</label>
+<label><input type="radio" name="q4" value="4"> Almost Always</label>
+</div>
+
+<div class="question">
+<p>5. I feel emotionally exhausted.</p>
+<label><input type="radio" name="q5" value="1"> Rarely</label>
+<label><input type="radio" name="q5" value="2"> Sometimes</label>
+<label><input type="radio" name="q5" value="3"> Often</label>
+<label><input type="radio" name="q5" value="4"> Almost Always</label>
+</div>
+
+<div class="question">
+<p>6. I feel lonely.</p>
+<label><input type="radio" name="q6" value="1"> Rarely</label>
+<label><input type="radio" name="q6" value="2"> Sometimes</label>
+<label><input type="radio" name="q6" value="3"> Often</label>
+<label><input type="radio" name="q6" value="4"> Almost Always</label>
+</div>
+
+<div class="question">
+<p>7. I feel unmotivated to do daily tasks.</p>
+<label><input type="radio" name="q7" value="1"> Rarely</label>
+<label><input type="radio" name="q7" value="2"> Sometimes</label>
+<label><input type="radio" name="q7" value="3"> Often</label>
+<label><input type="radio" name="q7" value="4"> Almost Always</label>
+</div>
+
+<div class="question">
+<p>8. I feel sad or down most of the day.</p>
+<label><input type="radio" name="q8" value="1"> Rarely</label>
+<label><input type="radio" name="q8" value="2"> Sometimes</label>
+<label><input type="radio" name="q8" value="3"> Often</label>
+<label><input type="radio" name="q8" value="4"> Almost Always</label>
+</div>
+
+<div class="question">
+<p>9. I worry too much about things.</p>
+<label><input type="radio" name="q9" value="1"> Rarely</label>
+<label><input type="radio" name="q9" value="2"> Sometimes</label>
+<label><input type="radio" name="q9" value="3"> Often</label>
+<label><input type="radio" name="q9" value="4"> Almost Always</label>
+</div>
+
+<div class="question">
+<p>10. I feel mentally tired even without much work.</p>
+<label><input type="radio" name="q10" value="1"> Rarely</label>
+<label><input type="radio" name="q10" value="2"> Sometimes</label>
+<label><input type="radio" name="q10" value="3"> Often</label>
+<label><input type="radio" name="q10" value="4"> Almost Always</label>
+</div>
+
+<button type="button" onclick="calculateScore()">Submit Assessment</button>
+
+</form>
+</section>
+
+<div id="result"></div>
+<!--footer-->
+    <footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-about">
+      <h2>MindCare</h2>
+      <p>Your Digital Mental Wellness Companion.</p>
+      <p>Track your mood • Practice mindfulness • Get support.</p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <a href="home.html">Home</a>
+      <a href="meditation.html">Meditation</a>
+      <a href="assesment.html">Assessment</a>
+      <a href="#">Help</a>
+    </div>
+
+    <div class="footer-resources">
+      <h3>Resources</h3>
+      <p>Breathing Exercises</p>
+      <p>Meditation Tools</p>
+      <p>Mental Health Assessment</p>
+      <p>Support & Helplines</p>
+    </div>
+
+    <div class="footer-support">
+      <h3>Emergency Support</h3>
+      <p>📞Tele-MANAS (National Mental Health Programme)
+ 14416 or 1800-891-4416 </p>
+      <p>📞 AASRA: +91 9820466726</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 MindCare • Built with ❤️ for Mental Care</p>
+    <p>"You are not alone. Support is always available."</p>
+  </div>
+</footer> 
+
+<script src="ass.js"></script>
+</body>
+</html>

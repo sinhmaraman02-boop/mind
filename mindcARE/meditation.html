@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relax & Breathe</title>
+    <link rel="stylesheet" href="stylemed.css"><!--page css-->
+    <link rel="stylesheet" href="style.css"><!--footer css-->
+    <link rel="stylesheet" href="nav.css"><!--navbar css-->
+    </head>
+ <body>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Meditation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!--navbar-->
+    <nav class="navbar">
+
+  
+      <div class="logo">
+        <img src="/img/WhatsApp Image 2026-03-13 at 12.27.48 PM (1).jpeg" alt="logo">
+        <span>MindCare</span>
+    </div>
+ <link rel="stylesheet" href="style.css">
+    <ul class="nav-links">
+        <li><a href="home.html" class="active">Home</a></li>
+        <li><a href="meditation.html">Meditation</a></li>
+        <li><a href="help.html">Help</a></li>
+        <li><a href="insights.html">Insights</a></li>
+        <li><a href="assesment.html">Assessment</a></li>
+    </ul>
+
+    <div class="nav-buttons">
+        <a href="help.html" class="btn-outline">Help</a>
+        <a href="meditation.html" class="btn-primary">Start Meditation</a>
+    </div>
+
+</nav>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+<h1>Meditation & Relaxation</h1>
+<p>Take a moment to breathe, focus, and find your inner calm.</p>
+</section>
+
+
+<!-- TOOLS SECTION -->
+
+<section class="tools-container">
+
+<!-- Guided Breathing -->
+
+<div class="card">
+
+<h2>🌬 Guided Breathing</h2>
+
+<div class="breathing-circle" id="breathingText">
+Paused
+</div>
+
+<p>Press start to continue</p>
+
+<div class="buttons">
+<button onclick="startBreathing()" class="start">▶ Start</button>
+<button onclick="resetBreathing()" class="reset">Reset</button>
+</div>
+
+</div>
+
+
+<!-- Meditation Timer -->
+
+<div class="card">
+
+<h2>🧘 Meditation Timer</h2>
+
+<div class="time-options">
+<button onclick="setTime(300)">5 min</button>
+<button onclick="setTime(600)">10 min</button>
+<button onclick="setTime(900)">15 min</button>
+</div>
+
+<h1 id="timer">05:00</h1>
+
+<div class="progress-bar"></div>
+
+<div class="buttons">
+<button onclick="startTimer()" class="start">▶ Start</button>
+<button onclick="resetTimer()" class="reset">Reset</button>
+</div>
+
+</div>
+
+
+<!-- Pomodoro Timer -->
+
+<div class="card">
+
+<h2>🍅 Pomodoro Focus Timer</h2>
+
+<p class="focus-label">🎯 Focus Time</p>
+
+<h1 id="pomodoro">25:00</h1>
+
+<div class="progress-bar"></div>
+
+<div class="buttons">
+<button onclick="startPomodoro()" class="start">▶ Start</button>
+<button onclick="resetPomodoro()" class="reset">Reset</button>
+</div>
+
+<p class="note">25 min focus → 5 min break</p>
+
+</div>
+
+
+<!-- Music Player -->
+
+<div class="card">
+
+<h2>🎵 Calming Music</h2>
+
+<h3>Nature Sounds</h3>
+<p>Rain & gentle thunder</p>
+
+<audio id="music">
+<source src="/music/WhatsApp Audio 2026-03-13 at 1.41.54 PM.mpeg" type="audio/mpeg">
+</audio>
+
+<div class="buttons">
+<button onclick="playMusic()" class="start">▶ Play</button>
+<button onclick="pauseMusic()" class="reset">Pause</button>
+</div>
+
+<input type="range" min="0" max="1" step="0.1"
+oninput="changeVolume(this.value)">
+
+</div>
+
+</section>
+   <footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-about">
+      <h2>MindCare</h2>
+      <p>Your Digital Mental Wellness Companion.</p>
+      <p>Track your mood • Practice mindfulness • Get support.</p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <a href="home.html">Home</a>
+      <a href="meditation.html">Meditation</a>
+      <a href="help">Help</a>
+      <a href="assesment.html">Assessment</a>
+    </div>
+
+    <div class="footer-resources">
+      <h3>Resources</h3>
+      <p>Breathing Exercises</p>
+      <p>Meditation Tools</p>
+      <p>Mental Health Assessment</p>
+      <p>Support & Helplines</p>
+    </div>
+
+    <div class="footer-support">
+      <h3>Emergency Support</h3>
+      <p>📞Tele-MANAS (National Mental Health Programme)
+ 14416 or 1800-891-4416 </p>
+      <p>📞 AASRA: +91 9820466726</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 MindCare • Built with ❤️ for Mental Care</p>
+    <p>"You are not alone. Support is always available."</p>
+  </div>
+</footer>
+
+
+<script src="medscript.js"></script>
+
+</body>
+</html>
+
+</body>
+</html>
